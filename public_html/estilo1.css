@@ -1,0 +1,68 @@
+/* 
+    Created on : 27 ago. 2023, 18:20:18
+    Author     : OscarBarnett
+*/
+* {
+  box-sizing: border-box;
+}
+body{ background-color: #14EF71;
+      font-family: Arial, Helvetica, sans-serif; 
+	  margin:2cm }
+
+/* Style the header */
+header {
+  background-color: #666;
+  padding: 30px;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+}
+
+/* Crea tres columnas que flotaran una al lado de la siguiente */
+/* Estilo para elemento nav (menú principal) */
+nav {
+  float:left;        /* flota a la izquierda */
+  width:20%;         /* Ocupa el 20% del ancho disponible */ 
+  height:300px;      /* altura, puede variar */
+  background:#ccc;   /* Fondo */
+  padding:20px;      /* Margen interno */
+}
+
+/* Estilo para los elementos del menú principal en nav */
+nav ul li {
+  list-style-type:none; /*sin viñeta */
+  padding:20px;           /* margen interno */
+}
+
+/*Estilo para la sección */
+article {
+  float:left;    /* A la izquierda */
+  padding:20px;  /* Margen interno */
+  width:60%;     /* Ocupa el 60% del ancho de visualización */
+  background-color:#f1f1f1;   /* color de fondo */
+  height:300px; /* similar altura a elemento nav y aside */
+}
+
+aside{
+  background:#ccc; /* fondo */
+  float:right;     /*flota a derecha */
+  padding:20px;    /* Margen interno */
+  width:20%;	    /* Ocupa 20% del ancho disponible */
+  height:300px;    /*Altura similar a nav y section */
+}
+
+/* Clear floats after the columns */
+section:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+/* Estilo para el footer */
+footer {
+  background-color: #777;  /* Color de fondo */
+  padding: 10px;           /* Margen interno */
+  text-align: center;      /*Alinemiento centro */
+  color: white;            /* Color blanco */ 
+}
